@@ -2,6 +2,12 @@
 
 Мобильное приложение для Android — логи тренировок с экспортом в AI.
 
+## Скачать
+
+[![Download APK](https://img.shields.io/badge/Download-APK%20v1.2-brightgreen?style=for-the-badge&logo=android)](https://github.com/DarekGul/workout-logger/releases/download/v1.2/workout-logger-v1.2.apk)
+
+> Открой ссылку на Android → скачается APK → установи (при необходимости разреши установку из неизвестных источников)
+
 ## Стек
 
 - **React Native** + **Expo SDK 54**
